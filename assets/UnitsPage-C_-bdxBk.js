@@ -1,1 +1,0 @@
-import{t as e}from"./UnitsOverview-DyDO90rS.js";import{t}from"./useDocumentTitle-CEofx84s.js";import"./config-Crys3eat.js";import{Sn as n,wn as r}from"./index-BcCbI8vW.js";import{t as i}from"./jsx-runtime-C4hHkb_k.js";var a=i();function o(){t(`Units`);let i=r(`calculus-and-vectors`)??n[0];return i?(0,a.jsx)(e,{course:i,headingLevel:1}):null}export{o as default};
