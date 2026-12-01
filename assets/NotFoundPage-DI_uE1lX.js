@@ -1,0 +1,1 @@
+import{t as e}from"./NotFoundView-VAHk_Olh.js";import{n as t}from"./cx-BI8FvEBj.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as default};
