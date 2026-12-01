@@ -1,1 +1,0 @@
-import{k as e}from"./index-Dns_DVnl.js";import{n as t}from"./cx-BI8FvEBj.js";var n=t(),r=`Beyond the Ontario curriculum expectations, but taught and tested in class`;function i(){return(0,n.jsx)(e,{tone:`neutral`,size:`sm`,title:r,children:`Extension`})}export{i as n,r as t};
